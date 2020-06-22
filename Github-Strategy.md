@@ -14,3 +14,6 @@ We'd like everyone to at least review the code and ask questions about it if it'
 
 ### New Issue!
 Once the merge conflicts have been fixed you can work on a new issue from the issue tracker, and so the strategy repeats.
+
+### Standups
+We'd like to do a standup at 12:00 pm every monday, wednessday and friday. If there are issues on tuesday or thursday, we would advise to message or call someone from the team.
