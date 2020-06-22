@@ -37,5 +37,15 @@ Heroku is a cloud platform that lets companies build, deliver, monitor and scale
 <br/>
 
 ## Using the hosting service
-I chose to work with Heroku. I primarily did this because I liked that Heroku uses a CLI. This makes it easier to update the content of the app on Heroku and gives a clear message when there is an error. I also preferred Heroku because it 
+I chose to work with Heroku. I primarily did this because I liked that Heroku uses a CLI. This makes it easier to update the content of the app on Heroku and gives a clear message when there is an error. I also preferred Heroku because it very beginner friendly, even though it uses CLI.
+
+### How to use
+1. Make an account on Heroku
+2. Install Heroku (Mac): `$brew tap heroku/brew && brew install heroku`
+3. Login: `$heroku login` (opens login on browser)
+4. Create new app by clicking the "New" button
+5. Add heroku remote: `$heroku git:remote -a app-play-date`
+6. Push application: `$git push heroku master`
+
+
 
