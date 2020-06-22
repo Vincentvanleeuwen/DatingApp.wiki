@@ -26,12 +26,16 @@ Heroku is a cloud platform that lets companies build, deliver, monitor and scale
 
 ### Pros and Cons
 ### Pros
-- \+  Heroku has it's own CLI. So you can push updates to heroku from the terminal so that the code stays up to date with Github.
+- \+  Heroku has it's own CLI. So you can push updates to Heroku from the terminal so that the code stays up to date with Github.
 - \+ You can view errors in the terminal, and make debugging easier.
 - \+ Makes connecting to Heroku very easy.
+- \+ Heroku has it's own databases. These go from free databases for demo's to databases that const $8.500 per month, and many different prices in between.
 
 ### Cons
 -  \- You can use it only with one person
 - \- The free option is limited. It's only online for 30 min, and after that it needs to reboot. That takes quite a while
-- \- 
+<br/>
+
+## Using the hosting service
+I chose to work with Heroku. I primarily did this because I liked that Heroku uses a CLI. This makes it easier to update the content of the app on Heroku and gives a clear message when there is an error. I also preferred Heroku because it 
 
