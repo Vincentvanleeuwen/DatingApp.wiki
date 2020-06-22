@@ -1,7 +1,37 @@
 # Deploying 
 Deployment is moving a website from a local environment to live servers. There are manny different ways of doing this. During this research we'll be looking at deploying using a commercial hosting service. We'll be focussing on two hosting services: `Glitch` and `Heroku`.
-
 <br/>
 
 ## Glitch
-<img width="1440" alt="Schermafbeelding 2020-06-22 om 15 07 35" src="https://user-images.githubusercontent.com/59770136/85291294-9b331180-b49a-11ea-8c8a-2a35d837a7f1.png">
+Glitch is a code editor in the browser where you can use many different code languages. To use Glitch as an hosting service you need to import your code and run it in Glitch. 
+
+![glitch](https://user-images.githubusercontent.com/59770136/85292152-c5390380-b49b-11ea-8268-39584be56e77.png)
+
+### Pros and Cons
+### Pros
+- \+  It's free to use
+- \+  You can use it with a team
+- \+  You can import code from Github
+
+### Cons
+-  \- Glitch doesn't automatically update based on updates done on Github. You need to change code on Glitch manually.
+- \- App goes offline when no users visit the site. 
+<br/>
+
+
+## Heroku
+Heroku is a cloud platform that lets companies build, deliver, monitor and scale apps. There is a limited free option that we will be looking at.
+
+![heroku](https://user-images.githubusercontent.com/59770136/85292162-c8cc8a80-b49b-11ea-97e9-ad18eda6b5e2.png)
+
+### Pros and Cons
+### Pros
+- \+  Heroku has it's own CLI. So you can push updates to heroku from the terminal so that the code stays up to date with Github.
+- \+ You can view errors in the terminal, and make debugging easier.
+- \+ Makes connecting to Heroku very easy.
+
+### Cons
+-  \- You can use it only with one person
+- \- The free option is limited. It's only online for 30 min, and after that it needs to reboot. That takes quite a while
+- \- 
+
