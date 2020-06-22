@@ -29,7 +29,7 @@ Heroku is a cloud platform that lets companies build, deliver, monitor and scale
 - \+  Heroku has it's own CLI. So you can push updates to Heroku from the terminal so that the code stays up to date with Github.
 - \+ You can view errors in the terminal, and make debugging easier.
 - \+ Makes connecting to Heroku very easy.
-- \+ Heroku has it's own databases. These go from free databases for demo's to databases that const $8.500 per month, and many different prices in between.
+- \+ Heroku has it's own databases. These go from free databases for demo's too databases that const $8.500 per month, and many different prices in between.
 
 ### Cons
 -  \- You can use it only with one person
