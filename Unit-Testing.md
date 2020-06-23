@@ -57,6 +57,20 @@ it('Should create a new dog', () => {
 
   });
 ```
+## Frameworks
+There are many unit testing frameworks out there. Each framework has different methods on creating unit tests.
+I will provide info about a few of them.
+### MochaJS
+MochaJS is one of the most popular unit testing frameworks out there. It supports unit testing for frontend and backend development.
+It uses describe() and it() to define your tests. You can think of "it should do this". You can write that like it('should do this', )
+To be able to use the tests you have to create a directory named test. In this directory you can then say for instance app_test.js. Once you run mocha, it'll find all the test files within the test directory.
+
+### Jest
+Jest is a popular framework created by Facebook. Because it's created by Facebook it has a big community. It's made with the intention of using it together with a framework like NodeJs, Vue, or React.
+Jest uses test() to specify a test. You have to create a file like so: app.test.js, where app.js is your default file.
+
+### AVA
+Ava is a minimal unit testing framework. It's different than mocha because it doesn't use describe() functions. It lets you have more freedom in the code that you write.
 
 ## Tips!
 
